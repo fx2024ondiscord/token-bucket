@@ -7,6 +7,7 @@ authors = ["fx2024ondiscord"]
 realm = "server"
 repository = "https://github.com/fx2024ondiscord/token-bucket"
 registry = "https://github.com/upliftgames/wally-index"
+exclude = ["tests", "scripts", "README.md", "CHANGELOG.md", "CONTRIBUTING.md", "SECURITY.md", "default.project.json"]
 
 [dependencies]
 

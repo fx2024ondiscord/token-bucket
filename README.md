@@ -15,14 +15,24 @@ A small, typed, keyed token-bucket rate limiter for Roblox server code. Each key
 
 ## Install
 
-Add this to your `wally.toml`:
+### Use from source
+
+Until the package is published to the Wally registry, clone the repository and map `src` into your Rojo project's server tree. The included [`default.project.json`](default.project.json) maps it to `ServerScriptService.Packages.TokenBucket`; merge that tree into your own Rojo project or copy `src` into the corresponding location.
+
+```sh
+git clone https://github.com/fx2024ondiscord/token-bucket.git
+```
+
+### Wally (after registry publication)
+
+Once the package is available in the registry under this scope, add this to your `wally.toml`:
 
 ```toml
 [dependencies]
 token-bucket = "fx2024ondiscord/token-bucket@0.1.0"
 ```
 
-Then run `wally install`. The GitHub source is available at [fx2024ondiscord/token-bucket](https://github.com/fx2024ondiscord/token-bucket). Wally registry installation becomes available once the package is accepted under its registered Wally scope.
+Then run `wally install`. The tagged source is also available in the [v0.1.0 GitHub release](https://github.com/fx2024ondiscord/token-bucket/releases/tag/v0.1.0).
 
 ## Usage
 

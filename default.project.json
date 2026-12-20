@@ -2,8 +2,11 @@
   "name": "token-bucket",
   "tree": {
     "$className": "ServerScriptService",
-    "TokenBucket": {
-      "$path": "src"
+    "Packages": {
+      "$className": "Folder",
+      "TokenBucket": {
+        "$path": "src"
+      }
     }
   }
 }
