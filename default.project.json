@@ -1,0 +1,9 @@
+{
+  "name": "token-bucket",
+  "tree": {
+    "$className": "ServerScriptService",
+    "TokenBucket": {
+      "$path": "src"
+    }
+  }
+}

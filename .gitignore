@@ -1,0 +1,8 @@
+# Local toolchain and generated output
+.rokit/
+Packages/
+wally.lock
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx

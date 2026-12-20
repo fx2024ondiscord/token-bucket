@@ -1,0 +1,15 @@
+[package]
+name = "fx2024ondiscord/token-bucket"
+description = "A typed, keyed token-bucket rate limiter for Roblox server-side Luau."
+version = "0.1.0"
+license = "MIT"
+authors = ["fx2024ondiscord"]
+realm = "server"
+repository = "https://github.com/fx2024ondiscord/token-bucket"
+registry = "https://github.com/upliftgames/wally-index"
+
+[dependencies]
+
+[server-dependencies]
+
+[dev-dependencies]
